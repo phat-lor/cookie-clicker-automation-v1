@@ -1,0 +1,48 @@
+# Quickshell only finds what is listed here
+singleton Bot Bot.qml
+singleton Look Look.qml
+singleton Stage Stage.qml
+AlertBar AlertBar.qml
+Ask Ask.qml
+Banner Banner.qml
+BlatantCard BlatantCard.qml
+Choice Choice.qml
+CompactBar CompactBar.qml
+Connect Connect.qml
+Dial Dial.qml
+EventList EventList.qml
+EventLog EventLog.qml
+Focus Focus.qml
+Fold Fold.qml
+Glass Glass.qml
+Glyph Glyph.qml
+GroupList GroupList.qml
+Heading Heading.qml
+HelpLine HelpLine.qml
+Hint Hint.qml
+InsightCard InsightCard.qml
+InsightPage InsightPage.qml
+MainPage MainPage.qml
+Named Named.qml
+NextBuy NextBuy.qml
+Notice Notice.qml
+PaceLine PaceLine.qml
+Panel Panel.qml
+Picker Picker.qml
+PinLine PinLine.qml
+PushButton PushButton.qml
+RoundButton RoundButton.qml
+Scroll Scroll.qml
+SearchField SearchField.qml
+SessionPage SessionPage.qml
+SettingsPage SettingsPage.qml
+Slide Slide.qml
+SuiteActions SuiteActions.qml
+SuiteGroup SuiteGroup.qml
+SuiteItem SuiteItem.qml
+SuitePage SuitePage.qml
+TabBar TabBar.qml
+Target Target.qml
+Toggle Toggle.qml
+Vault Vault.qml
+Words Words.qml

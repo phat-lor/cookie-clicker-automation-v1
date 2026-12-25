@@ -1,0 +1,37 @@
+[project]
+name = "cookie-clicker-automation-v1"
+version = "1.0.0"
+description = "Plays the dull parts of Cookie Clicker on Steam, with a glass HUD to steer it"
+readme = "README.md"
+authors = [{ name = "Pat" }]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+keywords = ["cookie-clicker", "automation", "autoclicker", "bot", "mod", "userscript", "liquid-glass", "quickshell", "hyprland", "steam"]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5; sys_platform == 'linux'",
+    "opencv-python-headless>=5.1.0.95; sys_platform == 'linux'",
+    "python-xlib>=0.33; sys_platform == 'linux'",
+    "websockets>=15",
+    "pyside6-essentials>=6.9; sys_platform != 'linux'",
+]
+
+[project.optional-dependencies]
+window-hud = ["pyside6-essentials>=6.9"]
+
+[project.scripts]
+cookie-clicker-automation-v1 = "cookie_clicker_automation_v1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyside6-essentials>=6.9",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["BLE001", "RUF059", "S110"]  # pretend games may fail in any way they like

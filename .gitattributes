@@ -1,0 +1,12 @@
+# The same line endings everywhere, because the built browser files and the in-game part are compared byte for byte.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.webp binary
+*.png binary
+*.jpg binary
+*.qsb binary
+
+# Built from browser/companion.js and src/cookie_clicker_automation_v1/mod/ by browser/build.py
+browser/console.js linguist-generated
+browser/cookie-clicker-automation-v1.user.js linguist-generated
+browser/steam-mod/main.js linguist-generated

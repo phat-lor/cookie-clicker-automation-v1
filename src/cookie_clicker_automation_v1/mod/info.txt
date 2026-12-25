@@ -1,0 +1,11 @@
+{
+	"Name": "Cookie Clicker Automation v1",
+	"ID": "cookie clicker automation v1",
+	"Author": "You",
+	"Description": "Lets your own automation play while the game is minimized or on another screen. It clicks, catches cookies and buys with cookies you have earned. The autopilot and the cheats are extras that stay off until you switch them on.",
+	"ModVersion": 2,
+	"GameVersion": 2.053,
+	"Date": "25/12/2026",
+	"Dependencies": [],
+	"AllowSteamAchievs": 1
+}

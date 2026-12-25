@@ -1,0 +1,11 @@
+{
+	"Name": "Cookie Clicker Automation v1, stand-alone",
+	"ID": "cookie clicker automation v1 stand alone",
+	"Author": "You",
+	"Description": "Plays the dull parts fairly and leaves the decisions to you, with optional extras. Needs nothing else. Do not use together with the Python version.",
+	"ModVersion": 1,
+	"GameVersion": 2.053,
+	"Date": "25/12/2026",
+	"Dependencies": [],
+	"AllowSteamAchievs": 1
+}

@@ -1,0 +1,10 @@
+Cookie Clicker Automation v1 — Copyright 2026 Pat (https://patna.win). An unofficial fan project; not affiliated with
+Orteil, DashNet or Playsaurus.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Redistributions and derivative works must keep this attribution, as section 4(d) of the license requires.
+
+Cookie Clicker, its name and its art belong to their owners and are not covered by this license. The program contains
+none of that art: the panel shows the icons of the game you have installed, and the browser edition loads them from the
+game's own page. They can be seen in the pictures of the panel in docs/, and in the pictures of the game's shop that
+the tests in tests/data read.
